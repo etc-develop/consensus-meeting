@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: consensus-meeting-etl
+Version: 0.1.0
+Summary: Zero-Hallucination VLM/LLM ETL Pipeline for Consensus Meeting PDFs
+Requires-Python: >=3.11
+Requires-Dist: pymupdf>=1.24.0
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: psycopg[binary]>=3.2.0
+Requires-Dist: pydantic>=2.7.0
+Requires-Dist: python-dotenv>=1.0.1

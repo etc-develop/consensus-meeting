@@ -1,0 +1,23 @@
+# Environment
+.env
+data/.vlm_cache/
+data/raw_pdfs/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+etl/.venv/
+etl/tmp_pages/
+
+# Rust
+backend/target/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db

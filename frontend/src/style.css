@@ -1,0 +1,143 @@
+@import 'tailwindcss';
+
+/* Markdown 演變時間軸排版、KaTeX 公式與引用膠囊樣式 */
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+	font-weight: 700;
+	color: #0f172a;
+	margin-top: 1.15rem;
+	margin-bottom: 0.5rem;
+	line-height: 1.4;
+}
+
+.markdown-body h3 {
+	font-size: 1rem;
+	padding-left: 0.65rem;
+	border-left: 3px solid #4f46e5;
+	background: linear-gradient(
+		90deg,
+		rgba(238, 242, 255, 0.85) 0%,
+		rgba(238, 242, 255, 0) 100%
+	);
+	padding-top: 0.2rem;
+	padding-bottom: 0.2rem;
+	border-radius: 0 0.375rem 0.375rem 0;
+}
+
+.markdown-body p {
+	margin-bottom: 0.65rem;
+	line-height: 1.75;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+	margin-bottom: 0.75rem;
+	padding-left: 1.35rem;
+}
+
+.markdown-body ul {
+	list-style-type: disc;
+}
+
+.markdown-body ol {
+	list-style-type: decimal;
+}
+
+.markdown-body li {
+	margin-bottom: 0.35rem;
+	line-height: 1.7;
+}
+
+.markdown-body strong {
+	font-weight: 600;
+	color: #1e293b;
+}
+
+.markdown-body code {
+	font-family:
+		ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+	font-size: 0.85em;
+	background-color: #f1f5f9;
+	padding: 0.12rem 0.35rem;
+	border-radius: 0.25rem;
+	color: #334155;
+}
+
+.markdown-body .katex-display {
+	margin: 0.65rem 0;
+	padding: 0.35rem 0.25rem;
+	overflow-x: auto;
+	overflow-y: hidden;
+}
+
+.ref-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.3rem;
+	margin: 0 0.2rem;
+	padding: 0.1rem 0.55rem;
+	font-size: 0.75rem;
+	font-weight: 600;
+	line-height: 1.4;
+	border-radius: 9999px;
+	background-color: #eef2ff;
+	color: #4338ca;
+	border: 1px solid #c7d2fe;
+	cursor: pointer;
+	transition: all 0.15s ease;
+	vertical-align: baseline;
+}
+
+.ref-pill:hover {
+	background-color: #4f46e5;
+	color: #ffffff;
+	border-color: #4f46e5;
+	box-shadow: 0 2px 6px rgba(79, 70, 229, 0.25);
+}
+
+.ref-pill-type-prop {
+	display: inline-block;
+	padding: 0.02rem 0.32rem;
+	font-size: 0.66rem;
+	font-weight: 700;
+	border-radius: 9999px;
+	background-color: #e0e7ff;
+	color: #3730a3;
+}
+
+.ref-pill-type-ann {
+	display: inline-block;
+	padding: 0.02rem 0.32rem;
+	font-size: 0.66rem;
+	font-weight: 700;
+	border-radius: 9999px;
+	background-color: #ccfbf1;
+	color: #0f766e;
+}
+
+.ref-pill:hover .ref-pill-type-prop {
+	background-color: rgba(255, 255, 255, 0.22);
+	color: #ffffff;
+}
+
+.ref-pill:hover .ref-pill-type-ann {
+	background-color: #99f6e4;
+	color: #134e4a;
+}
+
+.ref-pill-media {
+	display: inline-block;
+	padding: 0.05rem 0.35rem;
+	font-size: 0.68rem;
+	font-weight: 700;
+	border-radius: 9999px;
+	background-color: #fef3c7;
+	color: #b45309;
+	border: 1px solid #fde68a;
+}
+
+.ref-pill:hover .ref-pill-media {
+	background-color: #fde68a;
+	color: #78350f;
+}
